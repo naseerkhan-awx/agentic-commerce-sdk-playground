@@ -2,6 +2,8 @@
 
 Use Node.js 22.12 or later and npm.
 
+The chat only works for a merchant that is already onboarded to the Agentic Commerce Suite in the sandbox environment. Without that onboarding the SDK still loads, but the session token and chat requests fail. Ask your Airwallex account manager to enable agentic commerce on your sandbox account.
+
 ## Get sandbox credentials
 
 1. Sign in to the [Airwallex sandbox web app](https://www.sandbox.airwallex.com/app/). In account settings, open **Developer**, then **API keys**.
