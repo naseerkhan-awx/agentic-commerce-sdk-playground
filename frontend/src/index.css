@@ -1,0 +1,69 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: light dark;
+  background: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    background: #0f1412;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+.app {
+  height: 100%;
+}
+
+/* Mount target for the Assistant SDK. The SDK appends a fixed-position iframe
+   sized to the viewport, so this element only needs to exist in the DOM. */
+.assistant-mount {
+  height: 100%;
+}
+
+.fatal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 24px;
+  text-align: center;
+  background: inherit;
+  color: #1b1f1d;
+}
+
+@media (prefers-color-scheme: dark) {
+  .fatal {
+    color: #edf1ee;
+  }
+}
+
+.fatal h1 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.fatal p {
+  margin: 0;
+  max-width: 48ch;
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
